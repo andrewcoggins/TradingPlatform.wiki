@@ -8,23 +8,23 @@ numRuns: ""
    tradeableType: ""
    numTradeables: ""
  ]
-  valuation: [
-  	tradeableName: []
-   	distribution: ""
-   		generator: [
-   			name: ""
-   			parameters: {}
-   		]
-   	]
+ valuation: [
+  tradeableName: []
+  distribution: ""
+  generator: [
+   name: ""
+   parameters: {}
+  ]
+ ]
  endowments: [
-   tradeable: [
-     tradeableName: ""
-     numTradeables: ""
-     mustInclude: []
-   ]
-   money: ""
-   (frequency): ""
-   ]
+  tradeable: [
+   tradeableName: ""
+   numTradeables: ""
+   mustInclude: []
+  ] 
+  money: ""
+  (frequency): ""
+ ]
  seqmarket: [
    simmarket: [
      marketRules: 
