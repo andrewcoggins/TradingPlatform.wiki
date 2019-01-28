@@ -2,7 +2,7 @@ name: ""
 
 simulation [
 
-``numRuns: ""
+numRuns: ""
 
  tradeables: [
 
