@@ -1,8 +1,6 @@
-name: ""
-
+[name: ""
 simulation [
-
- numRuns: ""
+numRuns: ""
  tradeables: [
    tradeableName: ""
    tradeableType: ""
@@ -41,4 +39,4 @@ simulation [
      ]
    ]
  ] 
-]
+]]
