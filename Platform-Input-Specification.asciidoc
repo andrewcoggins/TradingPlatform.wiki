@@ -1,7 +1,6 @@
+spec: 
 
 name: ""
-
-
 simulation [
 numRuns: ""
  tradeables: [
