@@ -1,19 +1,27 @@
 name: ""
+
 simulation [
+
  numRuns: ""
+
  tradeables: [
+
    tradeableName: ""
+
    tradeableType: ""
+
    numTradeables: ""
+
  ]
-  valuation: [
-  	tradeableName: []
-   	distribution: ""
-   		generator: [
-   			name: ""
-   			parameters: {}
-   		]
-   	]
+
+ valuation: [
+  tradeableName: []
+  distribution: ""
+  generator: [
+   name: ""
+   parameters: {}
+  ]
+ ]
  endowments: [
    tradeable: [
      tradeableName: ""
