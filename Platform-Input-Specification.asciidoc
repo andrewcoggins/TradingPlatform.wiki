@@ -1,10 +1,9 @@
 
 name: ""
 
+
 simulation [
-
 numRuns: ""
-
  tradeables: [
    tradeableName: ""
    tradeableType: ""
