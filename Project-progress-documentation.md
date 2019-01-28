@@ -2,7 +2,7 @@
 **1/01 - 1/20:**
 refactored input spec, built parser, configs and managers to handle input. tested configs, and parser. Parser test has since broken. 
 
-**1/21 - 1/28: **
+**1/21 - 1/28:**
 moved Whiteboard into MarketManager. made delayTime a parameter of run() in ConfigRun. Created MessageServer Interface and class. Removed defunct packages; moved message.library package from platform folder to mechanism folder. Changed input specification to allow for joint distribution over types of tradeables. moved parsers and configs into brown.user.main. 
 
 **goals for 1/28:**
