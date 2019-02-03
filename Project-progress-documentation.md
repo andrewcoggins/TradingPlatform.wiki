@@ -28,3 +28,10 @@ moved Whiteboard into MarketManager. made delayTime a parameter of run() in Conf
 -simplified Account class
 -started Account test
 
+**goals for 2/2**
+-change 'mechanism' to 'communication'
+-move tradeables out of mechanism
+-move 'server' into 'communication'? 
+-orderbook- list of uncompleted transactions
+-finish last week's roll-over items. 
+-documentation for progress thus far. 
