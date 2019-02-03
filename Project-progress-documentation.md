@@ -25,6 +25,6 @@ moved Whiteboard into MarketManager. made delayTime a parameter of run() in Conf
 -wrote world manager test. 
 -wrote valuation manager test valuation creation. 
 -wrote valuation manager test agent valuation getting/setting.
--simplified account class
-
+-simplified Account class
+-started Account test
 
