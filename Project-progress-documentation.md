@@ -5,5 +5,26 @@ refactored input spec, built parser, configs and managers to handle input. teste
 **1/21 - 1/28:**
 moved Whiteboard into MarketManager. made delayTime a parameter of run() in ConfigRun. Created MessageServer Interface and class. Removed defunct packages; moved message.library package from platform folder to mechanism folder. Changed input specification to allow for joint distribution over types of tradeables. moved parsers and configs into brown.user.main. 
 
-**goals for 1/28:**
+**goals for 1/28-2/2:**
  refactor user.main package to accommodate change to input specification. move numRuns and delayTime into SimulationConfig. re-test simluation config. fix command line parser test. build working valuation distribution and test. build a working value generator and test. build working IValuation and test. delete totally defunct unit tests. Test 'easy' managers. create drafts of 'hard' managers (account manager, market manager). If possible, test account manager and start testing parts of market manager. 
+
+**1/28-2/2:**
+-refactored valuation distribution: map<String, List<ITradeable>>
+-created valuation config refactored tradeable config and simulation config.
+-refactored tests, wrote test for valuation config. 
+-rafactored valuation manager. 
+-added num individual runs for simulation
+-fixed command line parser test
+-fixed issues with generator constructor in config run and command line parser, related to new valuation config
+-created AbsValuation generator, rewrote normal generator, tested, deleted some other older valuations. 
+-tested AdditiveValuation
+-test additive valution distribution. 
+-rearranged main folder. moved managers into manager folder.
+-wrote tradeable manager test.  
+-wrote domain manager test. 
+-wrote world manager test. 
+-wrote valuation manager test valuation creation. 
+-wrote valuation manager test agent valuation getting/setting.
+-simplified account class
+
+
