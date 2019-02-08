@@ -32,7 +32,7 @@ the arguments within the nested argument `tradeables` specify what the name, typ
 
 These arguments within the nested argument `valuation` provide details about the distributions of agents' valuations over the simulation's tradeables. 
 
-`tradeableName`: specifies information about the tradeable(s) valued by the particular valuation scheme. In the case of a joint distribution over several tradeable names, multiple tradeable names are specified. 
+`tradeableName`: specifies information about the tradeable(s) valued by the particular valuation scheme. In the case of a joint distribution over several tradeable names, multiple tradeable names are specified. Note that every tradeable name specified in `valuation` must correspond to exactly one tradeable name in `tradeable`, and that every tradeable name specified in `tradeable` must have a corresponding entry in `valuation`
 
 `distribution`: gives the Java class name of the distribution from which individual agent valuations are drawn. The full list of options is found in the package `brown.auction.value.distribution.library`. 
 
