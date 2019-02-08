@@ -6,16 +6,20 @@ Input arguments specify the sequence of trading scenarios that the platform is g
 
 The inputs can be broadly categorized as follows: 
 
-**Outside-simulation arguments**: these arguments specify details that are external to the simulations. These are `name` and `delayTime`. 
+**Outside-simulation arguments**
+
+These arguments specify details that are external to the simulations. These are `name` and `delayTime`. 
 
 `name` gives a name to the trading platform session. This could be `Second Price Auction` or `Prediction Market Simulation` or whatever the user chooses. 
 
 `delayTime` specifies how long the run should wait for agents to register. A delay time of 15 would give agent-side user 15 seconds to register for the session. A delay time of 1 second, which is not suggested, would give agent-side users only one second to register for the session. 
 
 **NumRuns**: 
+
 the argument `numRuns` specifies how many times a Simulation will be run. Specifying a `numRuns` value of 1 will set the Simulation to run only once. Specifying a `numRums` value of 100 or 1000 will set the Simulation to run 100 or 1000 times, respectively. Note that if multiple simulations are specified in the JSON file, they will run in sequence: Simulation A, with a `numRuns` of 100 will run 100 times before simulation B is run at all. 
 
 **Tradeable arguments**
+
 the arguments within the nested argument `tradeables` specify what the name, type, and number of tradeables that will exist in the simulation. All other references to tradeables in this specification (in valuation and endowments) will reference the tradeables that are created via these arguments. 
 
 `tradeableName` specifies name of a set of tradeables. The names of tradeables are used to keep track of how the tradeables are valued and endowed to agents. The user can specify `tradeableName` to be whatever they choose, so long as it is unique within its respective simulation. Possible `tradeableName` inputs could be "default", "good", "google stock", "lollipop", and so on.
