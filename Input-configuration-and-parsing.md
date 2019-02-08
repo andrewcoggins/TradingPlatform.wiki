@@ -1,4 +1,4 @@
-### Input Configuration and Parameters
+## Input Configuration and Parameters
 
 On the server side, TP accepts two kinds of input: command line and JSON. The command line input specification can be found [here](https://github.com/andrewcoggins/TradingPlatform/wiki/Platform-Command-Line-Input-Specification). The JSON file input specification can be found [here](https://github.com/andrewcoggins/TradingPlatform/wiki/Platform-JSON-Input-Specification). 
 
@@ -14,4 +14,19 @@ The inputs can be broadly categorized as follows:
 
 **NumRuns**: 
 the argument `numRuns` specifies how many times a Simulation will be run. Specifying a `numRuns` value of 1 will set the Simulation to run only once. Specifying a `numRums` value of 100 or 1000 will set the Simulation to run 100 or 1000 times, respectively. Note that if multiple simulations are specified in the JSON file, they will run in sequence: Simulation A, with a `numRuns` of 100 will run 100 times before simulation B is run at all. 
+
+**Tradeable arguments**
+the arguments within the nested argument `tradeables` specify what the name, type, and number of tradeables that will exist in the simulation. All other references to tradeables in this specification (in valuation and endowments) will reference the tradeables that are created via these arguments. 
+
+`tradeableName` specifies name of a set of tradeables. The names of tradeables are used to keep track of how the tradeables are valued and endowed to agents. The user can specify `tradeableName` to be whatever they choose, so long as it is unique within its respective simulation. Possible `tradeableName` inputs could be "default", "good", "google stock", "lollipop", and so on.
+
+`TradeableType` specifies the type of a set of tradeables. **TODO: more detail on this**
+
+`numTradeables` specifies how many tradeables of a particular name will be created for the simulation.
+
+**Valuation arguments**
+
+These arguments provide details about the distributions of agents' valuations over the simulation's tradeables. 
+
+
 
