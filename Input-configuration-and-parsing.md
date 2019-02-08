@@ -1,0 +1,1 @@
+On the server side, TP accepts two kinds of input: command line and JSON. The command line input can be found `here`
