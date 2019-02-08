@@ -1,1 +1,1 @@
-On the server side, TP accepts two kinds of input: command line and JSON. The command line input can be found `here`
+On the server side, TP accepts two kinds of input: command line and JSON. The command line input specification can be found [here](https://github.com/andrewcoggins/TradingPlatform/wiki/Platform-Command-Line-Input-Specification). The JSON file input specification can be found [here](https://github.com/andrewcoggins/TradingPlatform/wiki/Platform-JSON-Input-Specification)
