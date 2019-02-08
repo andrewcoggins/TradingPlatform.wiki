@@ -1,1 +1,15 @@
-On the server side, TP accepts two kinds of input: command line and JSON. The command line input specification can be found [here](https://github.com/andrewcoggins/TradingPlatform/wiki/Platform-Command-Line-Input-Specification). The JSON file input specification can be found [here](https://github.com/andrewcoggins/TradingPlatform/wiki/Platform-JSON-Input-Specification)
+On the server side, TP accepts two kinds of input: command line and JSON. The command line input specification can be found [here](https://github.com/andrewcoggins/TradingPlatform/wiki/Platform-Command-Line-Input-Specification). The JSON file input specification can be found [here](https://github.com/andrewcoggins/TradingPlatform/wiki/Platform-JSON-Input-Specification). 
+
+Input arguments specify the sequence of trading scenarios that the platform is going to run, as well as information on the type and number of items that are going to be traded in these scenarios, how the agents will value these items, and how items and money are endowed to the agents at the beginning of the simulation.
+
+The inputs can be broadly categorized as follows: 
+
+**Outside-simulation arguments**: these arguments specify details that are external to the simulations. These are `name` and `delayTime`. 
+
+`name` gives a name to the trading platform session. This could be `Second Price Auction` or `Prediction Market Simulation` or whatever the user chooses. 
+
+`delayTime` specifies how long the run should wait for agents to register. A delay time of 15 would give agent-side user 15 seconds to register for the session. A delay time of 1 second, which is not suggested, would give agent-side users only one second to register for the session. 
+
+**NumRuns**: 
+the argument `numRuns` specifies how many times a Simulation will be run. Specifying a `numRuns` value of 1 will set the Simulation to run only once. Specifying a `numRums` value of 100 or 1000 will set the Simulation to run 100 or 1000 times, respectively. Note that if multiple simulations are specified in the JSON file, they will run in sequence: Simulation A, with a `numRuns` of 100 will run 100 times before simulation B is run at all. 
+
