@@ -15,7 +15,7 @@ numRuns: ""
   distribution: ""
   generator: [
    name: ""
-   parameters: {}
+   parameters: []
   ]
  ]
  endowments: [
