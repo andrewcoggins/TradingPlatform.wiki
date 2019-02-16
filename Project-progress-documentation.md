@@ -36,7 +36,7 @@ moved Whiteboard into MarketManager. made delayTime a parameter of run() in Conf
 -finish last week's roll-over items. 
 -documentation for progress thus far. 
 
-2-2 - 2/9:
+**2-2 - 2/9:**
 -mechanism -> communication
 -mechanism.tradeable -> platform
 -platform.server -> communication.messageserver
