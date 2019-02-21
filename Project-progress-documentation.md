@@ -36,7 +36,7 @@ moved Whiteboard into MarketManager. made delayTime a parameter of run() in Conf
 -finish last week's roll-over items. 
 -documentation for progress thus far. 
 
-**2-2 - 2/9:**
+**2/2 - 2/9:**
 -mechanism -> communication
 -mechanism.tradeable -> platform
 -platform.server -> communication.messageserver
@@ -47,3 +47,8 @@ moved Whiteboard into MarketManager. made delayTime a parameter of run() in Conf
 -initial endowment test
 -account manager test
 -documented command line input specification
+
+**2/9 - 2/23:**
+-Interfaces and abstract classes for Trade TradeRequest, Registration messages
+-Drafted market manager interface
+-interfaces for IInformationMessage and IInformationRequestMessage
