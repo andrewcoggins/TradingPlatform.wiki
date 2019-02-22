@@ -53,3 +53,4 @@ moved Whiteboard into MarketManager. made delayTime a parameter of run() in Conf
 -Drafted market manager interface
 -interfaces for IInformationMessage and IInformationRequestMessage
 -GameBidTest
+-OneSidedBidBundleTest
