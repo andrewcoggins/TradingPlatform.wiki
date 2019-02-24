@@ -8,6 +8,7 @@ moved Whiteboard into MarketManager. made delayTime a parameter of run() in Conf
 **goals for 1/28-2/2:**
  refactor user.main package to accommodate change to input specification. move numRuns and delayTime into SimulationConfig. re-test simluation config. fix command line parser test. build working valuation distribution and test. build a working value generator and test. build working IValuation and test. delete totally defunct unit tests. Test 'easy' managers. create drafts of 'hard' managers (account manager, market manager). If possible, test account manager and start testing parts of market manager. 
 
+
 **1/28-2/2:**
 -refactored valuation distribution: map<String, List<ITradeable>>
 -created valuation config refactored tradeable config and simulation config.
@@ -54,3 +55,7 @@ moved Whiteboard into MarketManager. made delayTime a parameter of run() in Conf
 -interfaces for IInformationMessage and IInformationRequestMessage
 -GameBidTest
 -OneSidedBidBundleTest
+-updated SimulteneousMarket
+-SimulataneousMarketTest
+-updated FlexibleRules
+-FlexibleRulesTest
