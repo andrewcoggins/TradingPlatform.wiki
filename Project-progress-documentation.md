@@ -59,3 +59,5 @@ moved Whiteboard into MarketManager. made delayTime a parameter of run() in Conf
 -SimulataneousMarketTest
 -updated FlexibleRules
 -FlexibleRulesTest
+
+**2/24 - 3/2:**
