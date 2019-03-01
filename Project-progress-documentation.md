@@ -61,3 +61,4 @@ moved Whiteboard into MarketManager. made delayTime a parameter of run() in Conf
 -FlexibleRulesTest
 
 **2/24 - 3/2:**
+removed option to specify number of tradeables per tradeable type for market. 
