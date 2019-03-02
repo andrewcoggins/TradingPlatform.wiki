@@ -38,8 +38,6 @@ numRuns: ""
        tCondition: ""
      tradeables: [
        tradeableName: ""
-       numTradeables: ""
-       mustInclude: []
      ]
    ]
  ] 
