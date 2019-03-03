@@ -62,3 +62,4 @@ moved Whiteboard into MarketManager. made delayTime a parameter of run() in Conf
 
 **2/24 - 3/2:**
 removed option to specify number of tradeables per tradeable type for market. 
+designed new architecture for MarketManager, SimulationManager, Whiteboard
