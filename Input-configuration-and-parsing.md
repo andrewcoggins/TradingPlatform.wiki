@@ -61,4 +61,6 @@ Each individual market is opened with a set of rules and tradeables.
 
 'tradeables' specifies what tradeables the market will run with. if a particular 'tradeableName' is specified, the market will be traded on all the tradeables with that name. 
 
+## Parameter parsing
 
+All parameters are initially received in a Main class, that either accepts command line arguments or a json. Depending on the input type, the arguments are parsed by a CommandLineParser class or a JsonParser class, and input into a series of configs for the argument types: ValuationConfig, TradeableConfig, EndowmentConfig and MarketConfig all house their respective input arguments. SimulationConfig collects all these seperate configs as well as the other simulation arguments. The SimulationConfig is parsed by another class, ConfigRun, that sets up the simulation's Managers and runs the simulation. From here, the platform side runs autonomously.  
