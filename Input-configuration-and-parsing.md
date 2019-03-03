@@ -40,7 +40,25 @@ These arguments within the nested argument `valuation` provide details about the
 
 **Endowment arguments:**
 
+Endowments for agents consist of tradeables and money. So input endowment arguments allow for the possibility of endowing agents with tradeables and money at the beginning of the simulation. 
+'tradeable' is the outer argument for specifying tradeables. Within it is 'tradeableName', which specifies the name of the tradeable to be endowed, 'numTradeables', which specifies the number of tradeables of that name to be endowed. 'Money' simply specifies how much money the agents should be endowed with at the beginning of the simulation. 
 
+It is feasible that all agents may not share the same initial endowment. The 'frequency' argument determines how frequently an endowment is given to agents, compared to other endowments. For instance, if three endowments are specified each with a frequency of 1, 2, and 1, the first and last will be assigned to agents with a frequency of 25%, while the second will be assigned to 50% of agents. This allows for some flexibility in providing unequal endowments. 
 
+**Market Arguments:**
+
+These arguments specify the sequence of markets that the simulation will run. The platform is able to run separate markets simultaneously, so this set of arguments specified a sequence of market blocks that are run simultaneously.
+
+'Seqmarket' defines the sequence of market blocks. 'SimMarket' defines each market block in the sequence. The Platform will run blocks of markets specified first in the list first. Note that a user does not have to enter more than one market in a SimMarket market block- if each SimMarket is defined to include only one market, the platform will run these markets in sequence. Alternatively, If the user specifies only one market block in SeqMarket, all the markets in this block will run simultaneously and then the simulation will end or reset. 
+
+Each individual market is opened with a set of rules and tradeables. 
+'aRule' specifies the market's allocation rule. 
+'pRule' specifies the market's payment rule.
+'qRule' specifies the market's query rule.
+'actRule' specifies the market's activity rule.
+'irPolicy' specifies the market's information revelation policy. 
+'tCondition' specifies the market's termination condition. 
+
+'tradeables' specifies what tradeables the market will run with. if a particular 'tradeableName' is specified, the market will be traded on all the tradeables with that name. 
 
 
