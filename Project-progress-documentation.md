@@ -77,3 +77,4 @@ moved Whiteboard into MarketManager. made delayTime a parameter of run() in Conf
 -filling in market manager, adding synchronization
 -beginning of updates to market interface, create market public state
 -abstract IErrorMessage to IStatusMessage
+-add resets to managers
