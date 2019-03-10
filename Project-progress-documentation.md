@@ -65,3 +65,11 @@ moved Whiteboard into MarketManager. made delayTime a parameter of run() in Conf
 -removed option to specify number of tradeables per tradeable type for market. 
 -designed new architecture for MarketManager, SimulationManager, Whiteboard. 
 -Completed input parameters and parsing documentation. (need to fix some formatting)
+
+**3/3 - 3/8:**
+-updated message structure- added and deleted messages
+-simplified IMessageServer class
+-removed IChannel classes
+-updated ISimulationManager class
+-updated IMarketManager class
+
