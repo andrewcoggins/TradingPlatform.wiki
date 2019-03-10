@@ -72,4 +72,6 @@ moved Whiteboard into MarketManager. made delayTime a parameter of run() in Conf
 -removed IChannel classes
 -updated ISimulationManager class
 -updated IMarketManager class
+-updated methods in IAccountManager
+-updates methods in IValuationManager
 
