@@ -86,4 +86,5 @@ moved Whiteboard into MarketManager. made delayTime a parameter of run() in Conf
 -implemented item-cart structure, and the changes it has on valuation and bid bundles. 
 -added 'name' field to Tradeable
 -updated failing tests to pass. 
+-added detail to whiteboard, MarketManager, SimulationManager
 
