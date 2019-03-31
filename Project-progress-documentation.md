@@ -78,3 +78,12 @@ moved Whiteboard into MarketManager. made delayTime a parameter of run() in Conf
 -beginning of updates to market interface, create market public state
 -abstract IErrorMessage to IStatusMessage
 -add resets to managers
+
+**3/9-3/15**
+-drew up item-cart structure
+
+**3/16-3/31**
+-implemented item-cart structure, and the changes it has on valuation and bid bundles. 
+-added 'name' field to Tradeable
+-updated failing tests to pass. 
+
