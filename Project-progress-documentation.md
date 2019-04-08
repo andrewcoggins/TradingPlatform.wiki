@@ -88,3 +88,8 @@ moved Whiteboard into MarketManager. made delayTime a parameter of run() in Conf
 -updated failing tests to pass. 
 -added detail to whiteboard, MarketManager, SimulationManager
 
+**4/01-4/07**
+-updated valuation packages with an expanded structure. 
+-wrote basic query and activity rules
+-updated market, marketstate and whiteboards to make everything fit together smoothly
+-removed ITradeable from items
