@@ -4,6 +4,7 @@
 name: ""
 StartingDelayTime: ""
 SimulationDelayTime: ""
+numTotalRuns: ""
 simulation [
 numRuns: ""
  tradeables: [
