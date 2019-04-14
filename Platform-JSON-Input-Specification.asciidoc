@@ -8,7 +8,6 @@ simulation [
 numRuns: ""
  tradeables: [
    tradeableName: ""
-   tradeableType: ""
    numTradeables: ""
  ]
  valuation: [
