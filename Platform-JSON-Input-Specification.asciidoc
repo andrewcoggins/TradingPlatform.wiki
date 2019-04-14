@@ -2,8 +2,8 @@
 ----
 
 name: ""
-StartingDelayTime: ""
-SimulationDelayTime: ""
+startingDelayTime: ""
+simulationDelayTime: ""
 numTotalRuns: ""
 simulation [
 numRuns: ""
