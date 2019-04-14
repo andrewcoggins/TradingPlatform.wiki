@@ -11,12 +11,14 @@ numRuns: ""
    tradeableType: ""
    numTradeables: ""
  ]
- valuation: 
+ valuation: [
   distribution: ""
   generator: [
    name: ""
    parameters: []
   ]
+  tradeables: []
+ ]
  endowments: [
   tradeable: [
    tradeableName: ""
