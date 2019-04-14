@@ -22,7 +22,6 @@ numRuns: ""
   tradeable: [
    tradeableName: ""
    numTradeables: ""
-   mustInclude: []
   ] 
   money: ""
   (frequency): ""
