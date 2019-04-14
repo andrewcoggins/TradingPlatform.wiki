@@ -34,6 +34,7 @@ numRuns: ""
        qRule: ""
        actRule: ""
        irPolicy: ""
+       innerIrPolicy: ""
        tCondition: ""
      tradeables: [
        tradeableName: ""
