@@ -12,7 +12,6 @@ numRuns: ""
    numTradeables: ""
  ]
  valuation: [
-  tradeableName: []
   distribution: ""
   generator: [
    name: ""
