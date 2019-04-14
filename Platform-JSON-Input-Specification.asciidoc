@@ -17,7 +17,9 @@ numRuns: ""
    name: ""
    parameters: []
   ]
-  tradeables: []
+  tradeables: [
+   tradeableName: ""
+  ]
  ]
  endowments: [
   tradeable: [
