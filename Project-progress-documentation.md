@@ -93,3 +93,13 @@ moved Whiteboard into MarketManager. made delayTime a parameter of run() in Conf
 -wrote basic query and activity rules
 -updated market, marketstate and whiteboards to make everything fit together smoothly
 -removed ITradeable from items
+
+**4/14-4/21**
+-Wrote working JSON parser class
+
+**4/21-5/05**
+-Dynamic loading with reflection for kryo startup
+-test Carts, items, 
+-fix tests for base Client, Server
+-Create Simple highest price allocation, test
+-Create one shot termination and test
