@@ -14,3 +14,5 @@ Once TP's server is started, it will sleep for a specified amount of time and al
 
 ![](https://github.com/andrewcoggins/TradingPlatform/blob/master/images/Screen%20Shot%202019-08-08%20at%204.45.55%20PM.png)
 
+After the agents are registered and the server's registration period is over, the simulation will run to completion.
+
