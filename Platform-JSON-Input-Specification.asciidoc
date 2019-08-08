@@ -17,17 +17,19 @@ numRuns: ""
    name: ""
    parameters: []
   ]
-  tradeables: [
-   tradeableName: ""
+  items: [
+   itemName: ""
   ]
  ]
  endowments: [
-  tradeable: [
-   tradeableName: ""
-   numTradeables: ""
-  ] 
-  money: ""
-  (frequency): ""
+  distribution: ""
+  generator: [
+   name: ""
+   parameters: []
+  ]
+  items: [
+   itemName: ""
+  ]
  ]
  seqmarket: [
    simmarket: [
@@ -39,8 +41,8 @@ numRuns: ""
        irPolicy: ""
        innerIrPolicy: ""
        tCondition: ""
-     tradeables: [
-       tradeableName: ""
+     items: [
+       itemName: ""
      ]
    ]
  ] 
