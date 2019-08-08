@@ -8,3 +8,5 @@ To start the server, simply run Main.java, within the directory 'brown.user.main
 
 ![](https://github.com/andrewcoggins/TradingPlatform/blob/master/images/Screen%20Shot%202019-08-08%20at%204.37.25%20PM.png)
 
+
+Once TP's server is started, it will sleep for a specified amount of time and allow agents to register. During this time, users must start their agents to register them to the platform. To start an agent, a user simply runs the agent. 
