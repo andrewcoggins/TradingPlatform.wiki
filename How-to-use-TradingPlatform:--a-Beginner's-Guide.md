@@ -16,3 +16,4 @@ Once TP's server is started, it will sleep for a specified amount of time and al
 
 After the agents are registered and the server's registration period is over, the simulation will run to completion.
 
+### Running TP in a .java file using Threads
