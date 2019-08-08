@@ -6,3 +6,5 @@ A complete simulation of the platform occurs when agents connect to and interact
 **Starting the Server**
 To start the server, simply run Main.java, within the directory 'brown.user.main.library', with one argument specifying path to the JSON file containing the scenario's inputs. By convention, all these JSON files will be stored in the folder /input_configs within the top-level directory. In an IDE, this argument can be specified in the project's run configurations. In Eclipse, one could specify the argument as follows: 
 
+![](https://github.com/andrewcoggins/TradingPlatform/blob/master/images/Screen%20Shot%202019-08-08%20at%204.37.25%20PM.png)
+
