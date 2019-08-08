@@ -4,7 +4,7 @@ TradingPlatform is easy to use. This page describes how to run a Simulation in t
 A complete simulation of the platform occurs when agents connect to and interact with the server where the simulation is hosted. In order for this to occur, the server has to be started, and then the agents must connect to the server- the server and the agent are independent entities that communicate using sockets. After the server has been started, there is a short period during which agents can register with the server. 
 
 **Starting the Server**
-To start the server, simply run Main.java, within the directory 'brown.user.main.library', with one argument specifying path to the JSON file containing the scenario's inputs. By convention, all these JSON files will be stored in the folder /input_configs within the top-level directory. In an IDE, this argument can be specified in the project's run configurations. In Eclipse, one could specify the argument as follows: 
+To start the server, simply run Main.java, within the directory 'brown.user.main.library', with one argument specifying path to the JSON file containing the scenario's inputs. By convention, all these JSON files will be stored in the folder /input_configs within the top-level directory. In an IDE, this argument can be specified in the project's run configurations. Given an input file called 'basic_input.json', in Eclipse one could specify the argument as follows: 
 
 ![](https://github.com/andrewcoggins/TradingPlatform/blob/master/images/Screen%20Shot%202019-08-08%20at%204.37.25%20PM.png)
 
