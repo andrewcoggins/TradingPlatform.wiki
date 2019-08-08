@@ -17,3 +17,5 @@ Once TP's server is started, it will sleep for a specified amount of time and al
 After the agents are registered and the server's registration period is over, the simulation will run to completion.
 
 ### Running TP in a .java file using Threads
+
+Running the Platform using Threads takes advantage of the fact that the server and each individual agent run in a separate Java thread. While running the Platform directly from an IDE may be more convenient for beginners and for teaching exercises/competitions, running the Platform from another file may be more convenient for controlled settings. 
