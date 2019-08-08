@@ -104,3 +104,5 @@ moved Whiteboard into MarketManager. made delayTime a parameter of run() in Conf
 -Create Simple highest price allocation, test
 -Create one shot termination and test
 -Resurrected Trading Platform Trello board
+
+**5/05 onward: refer to Trello board**
