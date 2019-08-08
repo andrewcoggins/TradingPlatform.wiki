@@ -10,7 +10,7 @@ A complete simulation of the platform occurs when agents connect to and interact
 ![](https://github.com/andrewcoggins/TradingPlatform/blob/master/images/Screen%20Shot%202019-08-08%20at%204.37.25%20PM.png)
 
 
-Once TP's server is started, it will sleep for a specified amount of time and allow agents to register. During this time, users must start their agents to register them to the platform. **To start an agent, simply run the agent (i.e. BasicAgent.java)**. All agents are stored in the directory brown.user.agent.library. If an agent successfully connects, the agent and server consoles will both indicate that the agent has registered to the server. The server will assign the agent with a unique ID. 
+Once TP's server is started, it will sleep for a specified amount of time and allow agents to register. During this time, users must start their agents to register them to the platform. **To start an agent, simply run the agent file (i.e. BasicAgent.java)**. All agents are stored in the directory brown.user.agent.library. If an agent successfully connects, the agent and server consoles will both indicate that the agent has registered to the server. The server will assign the agent with a unique ID. 
 
 ![](https://github.com/andrewcoggins/TradingPlatform/blob/master/images/Screen%20Shot%202019-08-08%20at%204.45.55%20PM.png)
 
