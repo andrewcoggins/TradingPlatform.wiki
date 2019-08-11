@@ -20,4 +20,4 @@ After the agents are registered and the server's registration period is over, th
 
 Running the Platform using Threads takes advantage of the fact that the server and each individual agent run in a separate Java thread. While running the Platform directly from an IDE may be more convenient for beginners and for teaching exercises/competitions, running the Platform from another file may be more convenient for controlled settings. 
 
-Doing so is equally simple- a user just needs to define a class that runs a server thread and any number of agent threads. An example of such a class can be found [here](https://github.com/andrewcoggins/TradingPlatform/blob/coggins_development/src/simulations/java/brown/simulations/BasicSimulation.java) 
+Doing so is equally simple- a user just needs to define a class that runs a server thread and any number of agent threads. An example of such a class can be found [here](https://github.com/andrewcoggins/TradingPlatform/blob/coggins_development/src/simulations/java/brown/simulations/BasicSimulation.java). By convention, all such simulations should be stored in src/simulations/java. 
