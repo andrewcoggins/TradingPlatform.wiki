@@ -1,3 +1,4 @@
+## Introduction 
 
 TradingPlatform is easy to use. This page outlines the basics that any student, teacher or researcher needs to effectively use TradingPlatform- it describes i. how to run a Simulation in the Trading Platform using an IDE (like eclipse) or using a Java file that runs the server and agents as separate threads, ii. how to specify input for a simulation, and iii. how to write functioning agent-side code. 
 
