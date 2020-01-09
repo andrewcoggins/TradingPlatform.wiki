@@ -36,4 +36,18 @@ Endowment and Valuation Distributions take generators as parameters. These gener
 
 Rules take no external parameters. They do not return anything, but instead update the internal states of their Markets. 
 
-Platform users should feel free to write their own Endowment and Valuation Distributions, Generators, and Rules, and store them in the appropriate directories. Platform users are also encouraged to write input config JSONs that specify simulations, and to write simulation runs in [this folder](https://github.com/andrewcoggins/TradingPlatform/tree/master/src/simulations/java/brown/simulations).  
+Platform users should feel free to write their own Endowment and Valuation Distributions, Generators, and Rules, and store them in the appropriate directories. Platform users are also encouraged to write input config JSONs that specify simulations, and to write simulation runs in [this folder](https://github.com/andrewcoggins/TradingPlatform/tree/master/src/simulations/java/brown/simulations). 
+
+## Writing agent code
+
+Trading Platform Agents run in separate threads than the rest of the platform. They communicate with the platform simulation through an event listener that responds to and sends messages via TCP. Every Platform run must have a Simulation, and a set of agents to participate in the Simulation. 
+
+Agents receive and send messages with the thread that is running the simulation ('Server'). These messages are found [here](https://github.com/andrewcoggins/TradingPlatform/tree/master/src/main/java/brown/communication/messages/library). 
+
+Agents receive messages requesting trades with the server- this prompts an agent method that will send a TradeMessage to the server in response. This is where the user can implement a bidding strategy. 
+
+At different points in an auction, an agent will also receive messages providing information about the market and the agent's winnings. These messages do not warrant a response, but can inform agent bidding strategies. 
+
+A very simple agent can be found [here](https://github.com/andrewcoggins/TradingPlatform/blob/master/src/main/java/brown/user/agent/library/SimpleAgent.java). 
+
+
