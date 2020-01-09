@@ -36,4 +36,4 @@ Endowment and Valuation Distributions take generators as parameters. These gener
 
 Rules take no external parameters. They do not return anything, but instead update the internal states of their Markets. 
 
-Platform users should feel free to write their own Endowment and Valuation Distributions, Generators, and Rules, and store them in the appropriate directories. Platform users are also encouraged to write input config JSONs that specify simulations, and simulation runs [here](https://github.com/andrewcoggins/TradingPlatform/tree/master/src/simulations/java/brown/simulations).  
+Platform users should feel free to write their own Endowment and Valuation Distributions, Generators, and Rules, and store them in the appropriate directories. Platform users are also encouraged to write input config JSONs that specify simulations, and to write simulation runs in [this folder](https://github.com/andrewcoggins/TradingPlatform/tree/master/src/simulations/java/brown/simulations).  
