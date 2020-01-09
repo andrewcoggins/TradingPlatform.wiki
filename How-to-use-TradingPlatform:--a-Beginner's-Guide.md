@@ -28,3 +28,4 @@ Doing so is equally simple- a user just needs to define a class that runs a serv
 
 ## Specifying Trading Platform input
 
+platform input is specified in an input JSON [like this one](https://github.com/andrewcoggins/TradingPlatform/blob/master/input_configs/basic_auction.json). 
