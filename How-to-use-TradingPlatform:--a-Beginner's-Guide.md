@@ -28,7 +28,7 @@ Doing so is equally simple- a user just needs to define a class that runs a serv
 
 ## Specifying Trading Platform input
 
-platform input is specified in an input JSON [like this one](https://github.com/andrewcoggins/TradingPlatform/blob/master/input_configs/basic_auction.json). An input guide can be found [here](https://github.com/andrewcoggins/TradingPlatform/wiki/Platform-JSON-Input-Specification) and the input specification can be found [here](https://github.com/andrewcoggins/TradingPlatform/wiki/Platform-JSON-Input-Specification). 
+platform input is specified in an input JSON [like this one](https://github.com/andrewcoggins/TradingPlatform/blob/master/input_configs/basic_auction.json). An input guide can be found [here](https://github.com/andrewcoggins/TradingPlatform/wiki/Input-configuration-and-parsing) and the input specification can be found [here](https://github.com/andrewcoggins/TradingPlatform/wiki/Platform-JSON-Input-Specification). 
 
 The input configuration specifies the simulation the platform will run. Many of the input parameters are pointers to classes within the platform code. Endowment distributions are imported from [this folder](https://github.com/andrewcoggins/TradingPlatform/tree/master/src/main/java/brown/auction/endowment/distribution/library). Value distributions are imported from [this folder](https://github.com/andrewcoggins/TradingPlatform/tree/master/src/main/java/brown/auction/value/distribution). Random number generators used for Valuations and Endowments are found in [this folder](https://github.com/andrewcoggins/TradingPlatform/tree/master/src/main/java/brown/auction/value/generator/library). Rules are found [here](https://github.com/andrewcoggins/TradingPlatform/tree/master/src/main/java/brown/auction/rules). 
 
