@@ -1,6 +1,6 @@
 ## Input Configuration and Parameters
 
-On the server side, TP accepts two kinds of input: command line and JSON. The command line input specification can be found [here](https://github.com/andrewcoggins/TradingPlatform/wiki/Platform-Command-Line-Input-Specification). The JSON file input specification can be found [here](https://github.com/andrewcoggins/TradingPlatform/wiki/Platform-JSON-Input-Specification). 
+On the server side, TP accepts JSON input. The JSON file input specification can be found [here](https://github.com/andrewcoggins/TradingPlatform/wiki/Platform-JSON-Input-Specification). 
 
 Input arguments specify the sequence of trading scenarios that the platform is going to run, as well as information on the type and number of items that are going to be traded in these scenarios, how the agents will value these items, and how items and money are endowed to the agents at the beginning of the simulation.
 
