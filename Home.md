@@ -1,1 +1,1 @@
-Welcome to the TradingPlatform wiki! 
+Welcome to the TradingPlatform wiki
